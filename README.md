@@ -32,7 +32,7 @@ Requirements
 
 This application needs the following:
 
- * Ruby v4.0.4
+ * Ruby v4.0.10
  * Postgres v9.6
  * Docker for development environment
 
