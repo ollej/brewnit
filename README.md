@@ -44,25 +44,25 @@ Use docker to setup a local development environment.
 ### Step 1 - Build
 
 ```
-docker-compose build
+docker compose build
 ```
 
 ### Step 2 - Start
 
 ```
-docker-compose up
+docker compose up
 ```
 
 ### Step 3 - Create database
 
 ```
-docker-compose run web rake db:create
+docker compose run web rake db:create
 ```
 
 ### Step 4 - Run database migrations
 
 ```
-docker-compose run web rake db:migrate
+docker compose run web rake db:migrate
 ```
 
 ### Step 5 - Create config
@@ -147,10 +147,10 @@ PROJECT_HONEYPOT_KEY=changeme
 SMTP_PASSWORD=changeme
 RECAPTCHA_SITE_KEY=changeme
 RECAPTCHA_SECRET_KEY=changeme
-SPAM_IP=space separated list of IP addresses to block
+SPAM_IP="space separated list of IP addresses to block"
 INKSCAPE_PATH=/usr/bin/inkscape
 SLACK_SIGNING_SECRET=changeme
-SPAM_COUNTRIES=space separated list of countries to block registrations from
+SPAM_COUNTRIES="space separated list of countries to block registrations from"
 ```
 
 Manual installation
