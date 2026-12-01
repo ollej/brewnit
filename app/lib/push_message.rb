@@ -6,9 +6,8 @@ class PushMessage
   def defaults
     {
       user:,
-      token:,
       title: I18n.t(:'common.notification.default_title'),
-      sound: :incoming
+      sound: "incoming"
     }
   end
 
@@ -24,11 +23,15 @@ class PushMessage
     user_key.present? && Rails.env.production?
   end
 
+  def client
+    Pushover::Client.new(token: token)
+  end
+
   def notify
     user_key = values[:user]
     Rails.logger.debug { "notify_pushover user: #{user_key} enabled? #{enabled?(user_key)} development? #{Rails.env.development?}" }
     return false unless enabled?(user_key)
-    Pushover.notification(values)
+    response = client.messages.create(**values)
     return true
   end
 end

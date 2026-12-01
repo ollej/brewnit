@@ -31,7 +31,7 @@ class LabelPresenter
     {
       title: I18n.t(:'common.notification.label.created.title', **@params),
       message: I18n.t(:'common.notification.label.created.message', **@params),
-      sound: :magic
+      sound: "magic"
     }
   end
 

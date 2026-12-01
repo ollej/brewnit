@@ -131,7 +131,7 @@ class User < ApplicationRecord
     {
       title: I18n.t(:'common.notification.user.created.title', **pushover_translation),
       message: I18n.t(:'common.notification.user.created.message', **pushover_translation),
-      sound: :bugle,
+      sound: "bugle",
       url: Rails.application.routes.url_helpers.user_url(self)
     }
   end
@@ -140,7 +140,7 @@ class User < ApplicationRecord
     {
       title: I18n.t(:'common.notification.user.destroyed.title', **pushover_translation),
       message: I18n.t(:'common.notification.user.destroyed.message', **pushover_translation),
-      sound: :siren,
+      sound: "siren",
     }
   end
 

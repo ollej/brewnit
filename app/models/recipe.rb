@@ -133,7 +133,7 @@ class Recipe < ApplicationRecord
     {
       title: I18n.t(:'common.notification.recipe.destroyed.title', **pushover_translation),
       message: I18n.t(:'common.notification.recipe.destroyed.message', **pushover_translation),
-      sound: :falling,
+      sound: "falling",
       user: pushover_user
     }
   end

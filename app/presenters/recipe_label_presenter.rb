@@ -41,7 +41,7 @@ class RecipeLabelPresenter
     {
       title: I18n.t(:'common.notification.label.created.title', **recipe_data),
       message: I18n.t(:'common.notification.label.created.message', **recipe_data),
-      sound: :magic
+      sound: "magic"
     }
   end
 
