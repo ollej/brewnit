@@ -96,6 +96,7 @@ Rails.application.configure do
   }
 
   config.active_record.logger = nil
+  config.assets.compile = false
   config.assets.quiet = true
   config.lograge.enabled = true
 
